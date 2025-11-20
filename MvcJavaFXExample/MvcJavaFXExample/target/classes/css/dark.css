@@ -1,0 +1,45 @@
+/* Entire scene background */
+.root {
+    -fx-background-color: black;
+    -fx-text-fill: black;
+}
+
+/* Top VBox (header + stats) */
+.header-section, .stats-section {
+    -fx-background-color: black;
+}
+
+.label {
+    -fx-text-fill: white; /* all labels white */
+}
+
+/* Stats cards */
+.stat-card {
+    -fx-background-color: black;
+}
+
+
+/* Table view */
+.table-view {
+    -fx-background-color: black;
+    -fx-control-inner-background: black;
+}
+
+/* Table cells */
+.table-cell, .table-row-cell {
+     -fx-text-fill: white;
+}
+
+/* Selected row */
+.table-row-cell:selected {
+    -fx-background-color: #222222; /* slightly different black for selection */
+}
+
+/* Status bar */
+.status-bar {
+    -fx-background-color: black;
+    -fx-text-fill: black;
+}
+.table-view .column-header .label {
+    -fx-text-fill: black !important;
+}
